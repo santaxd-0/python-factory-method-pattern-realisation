@@ -1,0 +1,41 @@
+# PyCharm
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/vcs.xml
+.idea/shelf/
+.idea/dictionaries/
+.idea/httpRequests/
+.idea/dataSources.xml
+.idea/sqlDataSources.xml
+.idea/watcherTasks.xml
+.idea/misc.xml # Optional: includes project interpreter path, might be useful to share
+.idea/*.iml # Project module files
+
+# Python virtual environment
+venv/
+.venv/
+env/
+.env/
+
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyd
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
